@@ -1,0 +1,11 @@
+.venv/
+venv/
+.review-dependencies/
+__pycache__/
+*.pyc
+.env
+data/*.csv
+output/
+*.log
+api-evidence/*.json
+!api-evidence/.gitkeep

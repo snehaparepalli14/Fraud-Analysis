@@ -1,0 +1,10 @@
+# Python 3.11/3.12. Matches the numerical versions used for the report.
+fastapi==0.165.2
+uvicorn==0.56.0
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+apscheduler==3.10.4
+pydantic==2.14.4
+prefect==3.9.6
+
